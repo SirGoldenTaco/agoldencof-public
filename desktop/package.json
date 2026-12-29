@@ -1,0 +1,59 @@
+{
+  "name": "agoldencof",
+  "productName": "aGoldenCOF",
+  "version": "1.1.0",
+  "description": "aGoldenCOF: host and start Cry of Fear",
+  "author": "SirGoldenTaco",
+  "license": "MIT",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "45.4.1",
+    "electron-builder": "26.18.1"
+  },
+  "build": {
+    "afterPack": "./ag-afterpack.js",
+    "appId": "ca.sirgoldentaco.agoldencof.public",
+    "files": [
+      "self.js",
+      "single.js",
+      "home.js",
+      "agdialog.js",
+      "main.js",
+      "game.js",
+      "cheats.js",
+      "patches.js",
+      "steam.js",
+      "updates.js",
+      "preload.js",
+      "tray.js",
+      "danger.js",
+      "i18n-main.js",
+      "icon.png",
+      "web/**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "icon.ico"
+    },
+    "portable": {
+      "artifactName": "aGoldenCOF.exe",
+      "unpackDirName": "aGoldenCOF"
+    },
+    "publish": null
+  }
+}

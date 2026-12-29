@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; img-src 'self'; connect-src 'self'">
+<title>aGoldenCOF</title>
+<script src="i18n.js" data-langs="en,de,es,fr,it,ja,ko,nl,pl,pt-BR,ru,tr,uk,zh-CN,zh-TW"></script>
+<style>
+:root{color-scheme:dark;--bg:#14161a;--card:#1e2127;--line:#2c3038;--text:#eceef2;--dim:#9aa1ad;--gold:#e3b341;--ink:#1b1503;--well:#12141a;--bad:#ff7b72;--good:#56d364}
+html[data-t=light]{color-scheme:light;--bg:#f3f4f6;--card:#fff;--line:#d3d8df;--text:#1b1f25;--dim:#5b6370;--gold:#8c6400;--ink:#fff;--well:#f7f8fa;--bad:#c22b2b;--good:#1a7f37}
+html[data-t=amoled]{--bg:#000;--card:#0c0d10;--line:#24282f;--well:#000}
+*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:rgba(140,148,160,.45) transparent}
+body{margin:0;padding:14px 16px 32px;background:var(--bg);color:var(--text);font:16px/1.4 "Segoe UI",system-ui,sans-serif}
+h2{font-size:15px;margin:0 0 8px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.grow{flex:1}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:10px}
+button{font:inherit;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:transparent;color:var(--text);cursor:pointer}
+button:hover{border-color:var(--gold)}button:disabled{opacity:.5;cursor:default}
+button.on,button.go{background:var(--gold);color:var(--ink);border-color:var(--gold);font-weight:600}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.top h1{font-size:18px;font-weight:700;margin:0;white-space:nowrap}.top h1 b{color:var(--gold)}
+.ver{border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:700;white-space:nowrap}
+.plat{font-size:13px;font-weight:600;color:var(--dim)}.div{width:1px;height:34px;background:var(--line);margin:0 8px}
+.join{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;max-width:100%}
+.join button{flex:1 0 auto;border:0;border-left:1px solid var(--line);border-radius:0;background:transparent;color:var(--dim);font-weight:700;font-size:14.5px;padding:8px 16px}
+.join button:first-child{border-left:0}.join button:hover{color:var(--text)}.join button.on{background:var(--gold);color:var(--ink)}.join button:focus-visible{outline-offset:-3px}
+@media (max-width:700px){.div{display:none}}
+.top img{width:24px;height:24px}.top .r{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}.top .r button{font-size:14px;font-weight:700;padding:8px 14px}
+.set{display:grid;grid-template-columns:236px minmax(0,1fr);column-gap:28px;align-items:start}.set>.col{max-width:1100px}.set .card{scroll-margin-top:12px}
+#rail{position:sticky;top:12px;display:flex;flex-direction:column;gap:3px;margin-top:10px}#rail button{border:0;text-align:left;font-weight:600;font-size:14.5px;color:var(--dim);padding:8px 13px;border-radius:9px}#rail button:hover{color:var(--text)}#rail button.on{background:var(--card);color:var(--text);box-shadow:inset 0 0 0 1px var(--line)}#rail button.red{color:var(--bad)}
+@media (max-width:1150px){.set{grid-template-columns:minmax(0,1fr)}#rail{position:static;flex-direction:row;flex-wrap:wrap}}
+input[type=text],input[type=number],input[type=search]{font:inherit;color:var(--text);background:var(--well);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-width:0}
+.maps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(200px,100%),1fr));gap:8px;margin:10px 0}
+.maps button{text-align:left}.maps button small{display:block;color:var(--dim);font-size:12px;overflow-wrap:anywhere}
+.maps button[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+.dim{color:var(--dim);font-size:14px}.bad{color:var(--bad)}.good{color:var(--good)}
+.msg{min-height:1.4em;margin:10px 2px 0;font-size:14px;overflow-wrap:anywhere}
+.tg{display:flex;gap:10px;align-items:center;margin-top:10px;cursor:pointer}.tg input{appearance:none;flex:none;width:44px;height:26px;border-radius:13px;background:#5b616c;margin:0;position:relative;cursor:pointer}.tg input::after{content:"";position:absolute;left:4px;top:4px;width:18px;height:18px;border-radius:50%;background:#fff}.tg input:checked{background:var(--gold)}.tg input:checked::after{transform:translateX(18px);background:var(--ink)}.tg input:disabled{opacity:.5}
+p{margin:0 0 8px}.lines span{display:block}summary{font-size:15px;font-weight:700}#msg:empty{min-height:0;margin:0}summary{cursor:pointer}
+.dz{background:#3a1113;border-color:#7a2226;color:#ffe3e1}.dz button{color:#ffe3e1;border-color:#a33}.dz .dim{color:#f0b9b5}
+.bar{position:sticky;bottom:0;background:var(--card);padding-top:8px}
+.vt{width:100%;border-collapse:collapse;font-size:14px}.vt th{text-align:left;color:var(--dim);font-weight:400;padding:4px}.vt td{padding:3px 4px;border-top:1px solid var(--line)}.vt td:first-child{overflow-wrap:anywhere}.vt input{width:100%;min-width:52px;max-width:90px;padding:6px 8px}.vt input.ch{border-color:var(--gold)}.vt small{display:block;color:var(--dim);font-size:12px}
+.scroll{max-height:440px;overflow:auto;margin:10px 0}
+[hidden]{display:none!important}
+</style></head><body>
+<header class="top"><img src="icon.png" alt=""><h1 translate="no">a<b>Golden</b>COF</h1><span class="ver" id="ver"></span><span class="plat">Windows</span><span class="div"></span>
+<div class="join" role="tablist"><button role="tab" data-tab="coop">Co-op</button><button role="tab" data-tab="solo">Single-player</button><button role="tab" data-tab="cheats">Cheats</button><button role="tab" data-tab="files">Game files</button></div>
+<div class="r"><button data-up>Check for updates</button><button role="tab" data-tab="set">⚙ Settings</button></div></header>
+<div class="card row"><span>Game: <span id="gs">checking...</span></span><span class="grow"></span><span class="dim" id="fs">Checking files...</span></div>
+<p class="msg" id="msg" role="status"></p>
+
+<section id="p-coop" class="card">
+  <div class="row"><button data-camp="1">First campaign (13)</button><button data-camp="2">Second campaign (29)</button><span class="grow"></span><input type="search" id="q" placeholder="Search all maps" aria-label="Search all maps"></div>
+  <div class="maps" id="maps"></div>
+  <div class="row bar"><button class="go grow" id="host"></button><button id="copy">Copy join line</button></div>
+</section>
+<section id="p-solo" class="card" hidden>
+  <h2>Single-player</h2><p>Opens the game's main menu. Choose New game or Load game there.</p><p class="dim lines" id="soloNote"></p>
+  <button class="go" id="solo">Open single-player</button>
+</section>
+<section id="p-cheats" hidden>
+  <div class="card"><h2>Switches</h2><p class="dim">Close the game before changing these. Stamina, ammo and syringes work in co-op and single-player. In co-op, friends in your game get them too.</p><div id="sw"></div></div>
+  <div class="card"><h2>Game values</h2><p class="dim">Speed, healing, weapon damage and enemies, for each difficulty. Changed values have a gold border. They apply when a map loads.</p>
+    <div class="row"><input type="search" id="vq" class="grow" placeholder="Search, such as sprint, syringe or shotgun" aria-label="Search game values"><label class="tg" style="margin:0"><input type="checkbox" id="vc">Only changed</label></div>
+    <div class="scroll"><table class="vt"><thead><tr><th>Value</th><th>Easy</th><th>Medium</th><th>Difficult</th><th>Nightmare</th></tr></thead><tbody id="vb"></tbody></table></div>
+    <div class="row"><button class="go" id="vs">Save values</button><button id="vd">Set all back to normal</button></div></div>
+  <div class="card"><h2>Console commands</h2><p class="dim">Open the console with ~ and paste. The game blocks god and noclip in co-op.</p><div class="row" id="cmds"></div></div>
+</section>
+<section id="p-files" class="card" hidden>
+  <h2>Game files</h2><p id="fd">Checking...</p><p class="dim lines" id="fo"></p>
+  <p class="dim">Before the first change, this app copies your original file and checks the copy. Restore puts every copy back.</p>
+  <div class="row"><button id="rest">Restore original files</button><button id="again">Check again</button></div>
+</section>
+<section id="p-set" class="set" hidden>
+  <nav id="rail" aria-label="Settings groups"></nav><div class="col">
+  <div class="card"><h2>Game window</h2><div class="row"><label>Width <input type="number" id="w" min="640" max="7680" style="width:110px"></label><label>Height <input type="number" id="h" min="480" max="4320" style="width:110px"></label><button id="saveSize">Save</button></div></div>
+  <div class="card"><h2>Game folder</h2><p id="gf" translate="no" style="overflow-wrap:anywhere"></p><div class="row"><button id="pickFolder">Choose the folder</button></div><p class="dim" style="margin:8px 0 0">Found by itself through Steam. Choose it only if it wasn't found.</p></div>
+  <div class="card"><h2>Join address</h2><div class="row"><input type="text" id="join" class="grow" aria-label="playit address and port" spellcheck="false"><button id="saveJoin">Save</button></div><p class="dim" style="margin:8px 0 0">The address your friends connect to. A tunnel such as playit.gg gives you one, so your own IP address stays hidden.</p></div>
+  <div class="card"><h2>Window</h2>
+    <label class="tg"><input type="checkbox" data-tray="min">Minimize to the system tray</label><label class="tg"><input type="checkbox" data-tray="close">Close to the system tray</label>
+    <label class="tg"><input type="checkbox" data-tray="ask">Ask before quitting</label><label class="tg"><input type="checkbox" data-tray="start">Start with Windows</label></div>
+  <div class="card"><h2>Display</h2><div class="row"><button data-theme="dark">Dark</button><button data-theme="light">Light</button><button data-theme="amoled">AMOLED</button></div><div class="row" style="margin-top:10px"><span>Text size</span><button id="tm" aria-label="Smaller text">-</button><span id="tz"></span><button id="tp" aria-label="Bigger text">+</button></div></div>
+  <details class="card" id="langCard" hidden><summary>Language</summary><div style="margin-top:10px"><input type="search" id="lq" placeholder="Search languages" aria-label="Search languages"></div><div class="row" id="langs" style="margin-top:10px"></div></details>
+  <div class="card"><h2>Updates</h2><div class="row"><button data-up>Check for updates</button><button id="force">Force update</button></div><label class="tg"><input type="checkbox" id="now">Install right away when I press Check for updates</label><p class="dim" style="margin:8px 0 0">Checks github.com only when you press the button. Force update installs the newest version again.</p></div>
+  <details class="card dz"><summary>Danger zone</summary><p class="dim" style="margin-top:10px">These only affect this app, never the game. Press 3 times, then confirm.</p><div class="row"><button data-dz="reset">Reset the app</button><button data-dz="uninstall">Uninstall</button></div></details>
+  </div>
+</section>
+<script src="app.js"></script></body></html>
