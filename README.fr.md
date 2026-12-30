@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > Cette page a été traduite automatiquement et peut contenir des erreurs. La page en anglais fait foi : [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@ L'app s'ouvre dans la langue de votre appareil si elle est disponible, sinon en 
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="Coop"></a><br><b>Coop</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="Triches"></a><br><b>Triches</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="Paramètres"></a><br><b>Paramètres</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="Thème clair"></a><br><b>Thème clair</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="Rejoindre"></a><br><b>Rejoindre</b></td></tr>
 </table>
 
 ## Ce qu'il fait
 
 - **Coop :** 42 cartes de la première et de la deuxième campagne, avec un champ de recherche. **Héberger la carte** lance le jeu sur celle que vous avez choisie, pour 4 joueurs au maximum.
+- **Rejoindre :** collez le code d'invitation d'un ami et appuyez sur **Rejoindre la partie**. Rien ne change dans les fichiers de votre jeu. **Rejoindre la dernière partie** vous y ramène.
 - **Solo :** ouvre le menu principal du jeu.
 - **Triches, toutes désactivées :**
   - endurance infinie
@@ -47,7 +51,7 @@ L'app s'ouvre dans la langue de votre appareil si elle est disponible, sinon en 
   - commandes de console dans les parties que vous hébergez
 - **Valeurs du jeu :** vitesse, soins, dégâts des armes et ennemis, pour chaque difficulté. Les valeurs modifiées ont une bordure dorée, et un seul bouton les remet toutes à la normale.
 - **Fichiers du jeu :** montre ce qui a été modifié et remet les originaux en place.
-- **Votre style :** thèmes Clair, Sombre et AMOLED, taille du texte et options de la zone de notification.
+- **Votre style :** thèmes Clair, Sombre et AMOLED, taille du texte, animations (désactivées au départ) et options de la zone de notification.
 
 **Tout est désactivé au départ.** Chaque interrupteur est désactivé la première fois que vous ouvrez l'app, et rien n'est modifié dans le jeu tant que vous n'activez pas quelque chose.
 
@@ -58,7 +62,7 @@ Vos amis ont besoin d'un moyen de joindre votre PC. Un tunnel comme [playit.gg](
 1. Configurez un tunnel UDP vers le port 27015 de votre PC.
 2. Dans l'app, ouvrez **Paramètres → Adresse de connexion**, saisissez l'adresse et le port donnés par le tunnel, puis appuyez sur **Enregistrer**. Une adresse IP seule n'est pas acceptée : la vôtre ne peut donc pas être partagée par erreur.
 3. Choisissez une carte et appuyez sur **Héberger la carte**. Attendez d'être dans la carte.
-4. Appuyez sur **Copier la ligne de connexion** et envoyez-la à votre ami, qui la colle dans la console du jeu (la touche ~).
+4. Appuyez sur **Copier la ligne de connexion** et envoyez-la à votre ami, qui la colle dans la console du jeu (la touche ~). Un ami qui a cette app peut utiliser un code d'invitation à la place : appuyez sur **Copier l'invitation**, et il le colle dans **Rejoindre**. Le code contient votre adresse de connexion, la carte et les triches activées, jamais votre adresse IP.
 
 Vos amis ont aussi besoin de Cry of Fear, mais pas de cette app. Le jeu est lancé avec `sv_lan 1`, ce qui le garde hors de la liste publique des serveurs.
 
@@ -126,7 +130,7 @@ Le jeu est trouvé grâce à Steam, dans n'importe quel dossier de bibliothèque
 - Windows 10 / 11 (64-bit). L'app n'a pas de version Linux ni Android.
 - Le jeu bloque `god` et `noclip` en coop.
 - Un projet de loisir, fourni tel quel, sans garantie.
-- Vous avez trouvé un bug ? [Ouvrir un ticket](../../issues/new/choose) (n'y mettez pas de détails personnels). Un problème de sécurité ? Voir [SECURITY.md](.github/SECURITY.md).
+- Vous avez trouvé un bug ? [Ouvrir un ticket](../../issues/new/choose) (n'y mettez pas de détails personnels). Un problème de sécurité ? Voir [SECURITY.md](.github/SECURITY.md). Dans l'app : **Paramètres → Proposer une idée ou signaler un bug** (ouvre cette page ; l'app elle-même n'envoie rien).
 
 ## Ce qui a changé
 

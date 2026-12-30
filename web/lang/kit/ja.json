@@ -1,4 +1,15 @@
 {
+ "Suggest or report a bug": "アイデアの提案・不具合の報告",
+ "Opens this app's page on GitHub in your browser. You write it and send it there; the app itself sends nothing.": "このアプリの GitHub ページをブラウザーで開きます。書くのも送るのもそこで行い、アプリ自体は何も送信しません。",
+ "Suggest an idea": "アイデアを提案",
+ "Report a bug": "不具合を報告",
+ "Filled in when you report a bug: {1}. What you post there is public, and it needs a free GitHub account.": "不具合の報告で自動入力される内容：{1}。投稿した内容は公開され、無料の GitHub アカウントが必要です。",
+ "Get aGoldenHub": "aGoldenHub を入手",
+ "More aGolden apps": "その他のaGoldenアプリ",
+ "Hide the bar (Settings brings it back)": "バーを非表示 (設定から再表示)",
+ "aGoldenHub keeps all your aGolden apps in one place: installing, versions and updates.": "aGoldenHub は、aGolden アプリをすべて 1 か所にまとめます: インストール、バージョン、アップデート。",
+ "Show the aGoldenHub bar at the bottom of the app": "アプリの下部にaGoldenHubバーを表示",
+ "It goes through the other aGolden apps, with the button to get aGoldenHub.": "他の aGolden アプリを通じて aGoldenHub を入手できます。",
  "Language": "言語",
  "Display": "表示",
  "Light": "ライト",
@@ -73,6 +84,7 @@
  "off": "オフ",
  "Settings": "設定",
  "folder": "フォルダー",
+ "Off": "オフ",
  "A small black command window titled \"Resetting {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the Settings folder (the app can't delete it while it's using it), opens the app again, and closes by itself.": "アプリが閉じた後、\"{1}をリセットしています…\" という小さな黒いコマンド ウィンドウが数秒間開きます。これはアプリが起動した Windows 標準のコマンド プロンプトです。アプリが閉じるのを待ち、Settings フォルダーを削除し（アプリは使用中には削除できないため）、アプリを再び開いて、自動的に閉じます。",
  "A small black command window titled \"Removing {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the folders listed above (the app can't delete them while it's running), says it's done, and closes by itself.": "アプリが閉じた後、\"{1}を削除しています…\" という小さな黒いコマンド ウィンドウが数秒間開きます。これはアプリが起動した Windows 標準のコマンド プロンプトです。アプリが閉じるのを待ち、上に表示されたフォルダーを削除し（アプリは実行中には削除できないため）、完了を知らせて、自動的に閉じます。",
  "its settings": "設定",
@@ -105,5 +117,12 @@
  "The internet is off in this app (Settings → AI and Internet).": "このアプリではインターネットがオフです (設定 → AI/インターネット)。",
  "Don't ask again": "今後表示しない",
  "Settings groups": "設定グループ",
- "Bring settings from another aGolden app": "他の aGolden アプリから設定をインポート"
+ "Bring settings from another aGolden app": "他の aGolden アプリから設定をインポート",
+ "Motion": "動き",
+ "Full": "すべて",
+ "Calm": "控えめ",
+ "Off by itself while your system's own animations are off.": "システムのアニメーションがオフの間は自動でオフになります。",
+ "Minimize": "最小化",
+ "Maximize": "最大化",
+ "Close": "閉じる"
 }

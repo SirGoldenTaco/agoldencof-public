@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > 本页面为机器翻译，可能存在错误。以英文页面为准：[README.md](README.md)
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="合作模式"></a><br><b>合作模式</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="作弊"></a><br><b>作弊</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="设置"></a><br><b>设置</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="浅色主题"></a><br><b>浅色主题</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="加入"></a><br><b>加入</b></td></tr>
 </table>
 
 ## 功能说明
 
 - **合作模式：** 第一和第二战役的 42 张地图，带搜索框。**开设地图**会以您选择的地图启动游戏，最多支持 4 名玩家。
+- **加入：** 粘贴朋友的邀请码，然后按**加入游戏**。您的游戏文件不会有任何更改。**重新加入上次的游戏**可让您回到游戏。
 - **单人模式：** 打开游戏的主菜单。
 - **作弊，初始全部关闭：**
   - 无限体力
@@ -47,7 +51,7 @@
   - 在您主持的游戏中使用控制台命令
 - **游戏数值：** 每个难度的速度、治疗量、武器伤害和敌人数值。更改过的数值会带有金色边框，一个按钮即可全部恢复为默认值。
 - **游戏文件：** 显示更改了哪些内容，并恢复原始文件。
-- **外观：** 浅色、深色和 AMOLED 主题、文本大小以及托盘选项。
+- **外观：** 浅色、深色和 AMOLED 主题、文本大小、动效（默认关闭）以及托盘选项。
 
 **一切初始均为关闭。** 首次打开时所有开关都是关闭的，在您开启某项之前，游戏不会有任何更改。
 
@@ -58,7 +62,7 @@
 1. 设置一个通向您电脑 27015 端口的 UDP 隧道。
 2. 在应用中打开**设置 → 加入地址**，输入隧道提供的地址和端口，然后按**保存**。不接受单纯的 IP 地址，以免误将您的 IP 地址分享出去。
 3. 选择一张地图并按**开设地图**。请等到您已进入地图并站定。
-4. 按**复制加入命令**并将其发送给好友，由好友粘贴到游戏的控制台中（~ 键）。
+4. 按**复制加入命令**并将其发送给好友，由好友粘贴到游戏的控制台中（~ 键）。安装了此应用的朋友也可以使用邀请码：按**复制邀请**，朋友将其粘贴到**加入**中。邀请码包含您的加入地址、地图和已开启的作弊，绝不包含您的 IP 地址。
 
 您的好友也需要 Cry of Fear，但不需要本应用。游戏使用 `sv_lan 1` 启动，因此不会出现在公共服务器列表中。
 
@@ -126,7 +130,7 @@
 - Windows 10 / 11（64 位）。本应用没有 Linux 或 Android 版本。
 - 游戏在合作模式中禁用 `god` 和 `noclip`。
 - 这是一个业余项目，按原样提供，不提供任何保修。
-- 发现 bug？[提交 issue](../../issues/new/choose)（请勿在其中包含个人详细信息）。存在安全问题？请参见 [SECURITY.md](.github/SECURITY.md)。
+- 发现 bug？[提交 issue](../../issues/new/choose)（请勿在其中包含个人详细信息）。存在安全问题？请参见 [SECURITY.md](.github/SECURITY.md)。在应用中：**设置 → 提出建议或报告错误**（会打开此页面；应用本身不发送任何内容）。
 
 ## 变更内容
 

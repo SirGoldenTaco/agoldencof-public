@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
+
 # aGoldenCOF
 
 Hosts Cry of Fear co-op on your own Windows PC: pick a map, start the game, switch cheats on or off, and put every original file back with one button.
@@ -29,11 +31,13 @@ The app opens in your device's language when it has it, in English otherwise. **
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="Co-op"></a><br><b>Co-op</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="Cheats"></a><br><b>Cheats</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="Settings"></a><br><b>Settings</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="Light theme"></a><br><b>Light theme</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="Join"></a><br><b>Join</b></td></tr>
 </table>
 
 ## What it does
 
 - **Co-op:** 42 maps from the first and second campaign, with a search box. **Host map** starts the game on the one you picked, for up to 4 players.
+- **Join:** paste a friend's invite code and press **Join game**. Nothing in your game files changes. **Rejoin last game** takes you back in.
 - **Single-player:** opens the game's main menu.
 - **Cheats, all off:**
   - infinite stamina
@@ -44,7 +48,7 @@ The app opens in your device's language when it has it, in English otherwise. **
   - console commands in games you host
 - **Game values:** speed, healing, weapon damage and enemies, for each difficulty. Changed values get a gold border, and one button sets them all back.
 - **Game files:** shows what was changed, and puts the originals back.
-- **Your look:** Light, Dark and AMOLED themes, text size, and tray options.
+- **Your look:** Light, Dark and AMOLED themes, text size, motion (off at first), and tray options.
 
 **Everything starts off.** Every switch is off the first time you open it, and nothing in the game is changed until you turn something on.
 
@@ -55,7 +59,7 @@ Friends need a way to reach your PC. A tunnel such as [playit.gg](https://playit
 1. Set up a UDP tunnel to port 27015 on your PC.
 2. In the app, open **Settings → Join address**, type the address and port the tunnel gave you, and press **Save**. A bare IP address isn't accepted, so yours can't be shared by mistake.
 3. Pick a map and press **Host map**. Wait until you're standing in the map.
-4. Press **Copy join line** and send it to your friend, who pastes it into the game's console (the ~ key).
+4. Press **Copy join line** and send it to your friend, who pastes it into the game's console (the ~ key). A friend who has this app can use an invite code instead: press **Copy invite**, and they paste it under **Join**. The code holds your join address, the map and which cheats are on, never your IP address.
 
 Your friends need Cry of Fear too, but not this app. The game is started with `sv_lan 1`, which keeps it off the public server list.
 
@@ -121,7 +125,7 @@ The game is found through Steam, in any library folder. If it isn't found, choos
 - Windows 10 / 11 (64-bit). The app has no Linux or Android version.
 - The game blocks `god` and `noclip` in co-op.
 - A hobby project, provided as is, without warranty.
-- Found a bug? [Open an issue](../../issues/new/choose) (keep personal details out of it). A security problem? See [SECURITY.md](.github/SECURITY.md).
+- Found a bug? [Open an issue](../../issues/new/choose) (keep personal details out of it). A security problem? See [SECURITY.md](.github/SECURITY.md). In the app: **Settings → Suggest or report a bug** (it opens this page; the app itself sends nothing).
 
 ## What changed
 

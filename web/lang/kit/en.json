@@ -1,4 +1,15 @@
 {
+ "Suggest or report a bug": "Suggest or report a bug",
+ "Opens this app's page on GitHub in your browser. You write it and send it there; the app itself sends nothing.": "Opens this app's page on GitHub in your browser. You write it and send it there; the app itself sends nothing.",
+ "Suggest an idea": "Suggest an idea",
+ "Report a bug": "Report a bug",
+ "Filled in when you report a bug: {1}. What you post there is public, and it needs a free GitHub account.": "Filled in when you report a bug: {1}. What you post there is public, and it needs a free GitHub account.",
+ "Get aGoldenHub": "Get aGoldenHub",
+ "More aGolden apps": "More aGolden apps",
+ "Hide the bar (Settings brings it back)": "Hide the bar (Settings brings it back)",
+ "aGoldenHub keeps all your aGolden apps in one place: installing, versions and updates.": "aGoldenHub keeps all your aGolden apps in one place: installing, versions and updates.",
+ "Show the aGoldenHub bar at the bottom of the app": "Show the aGoldenHub bar at the bottom of the app",
+ "It goes through the other aGolden apps, with the button to get aGoldenHub.": "It goes through the other aGolden apps, with the button to get aGoldenHub.",
  "Language": "Language",
  "Display": "Display",
  "Light": "Light",
@@ -73,6 +84,7 @@
  "off": "off",
  "Settings": "Settings",
  "folder": "folder",
+ "Off": "Off",
  "A small black command window titled \"Resetting {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the Settings folder (the app can't delete it while it's using it), opens the app again, and closes by itself.": "A small black command window titled \"Resetting {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the Settings folder (the app can't delete it while it's using it), opens the app again, and closes by itself.",
  "A small black command window titled \"Removing {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the folders listed above (the app can't delete them while it's running), says it's done, and closes by itself.": "A small black command window titled \"Removing {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the folders listed above (the app can't delete them while it's running), says it's done, and closes by itself.",
  "its settings": "its settings",
@@ -105,5 +117,12 @@
  "The internet is off in this app (Settings → AI and Internet).": "The internet is off in this app (Settings → AI and Internet).",
  "Don't ask again": "Don't ask again",
  "Settings groups": "Settings groups",
- "Bring settings from another aGolden app": "Bring settings from another aGolden app"
+ "Bring settings from another aGolden app": "Bring settings from another aGolden app",
+ "Motion": "Motion",
+ "Full": "Full",
+ "Calm": "Calm",
+ "Off by itself while your system's own animations are off.": "Off by itself while your system's own animations are off.",
+ "Minimize": "Minimize",
+ "Maximize": "Maximize",
+ "Close": "Close"
 }

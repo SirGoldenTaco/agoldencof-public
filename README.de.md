@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > Diese Seite wurde maschinell übersetzt und kann Fehler enthalten. Maßgeblich ist die englische Seite: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@ Die App öffnet sich in der Sprache Ihres Geräts, sofern diese verfügbar ist, 
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="Koop"></a><br><b>Koop</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="Cheats"></a><br><b>Cheats</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="Einstellungen"></a><br><b>Einstellungen</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="Helles Design"></a><br><b>Helles Design</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="Beitreten"></a><br><b>Beitreten</b></td></tr>
 </table>
 
 ## Was es tut
 
 - **Koop:** 42 Karten aus der ersten und zweiten Kampagne, mit Suchfeld. **Karte hosten** startet das Spiel auf der ausgewählten Karte, für bis zu 4 Spieler.
+- **Beitreten:** Fügen Sie den Einladungscode eines Freundes ein und drücken Sie **Spiel beitreten**. An Ihren Spieldateien ändert sich nichts. **Letztem Spiel erneut beitreten** bringt Sie zurück.
 - **Einzelspieler:** öffnet das Hauptmenü des Spiels.
 - **Cheats, alle aus:**
   - unendliche Ausdauer
@@ -47,7 +51,7 @@ Die App öffnet sich in der Sprache Ihres Geräts, sofern diese verfügbar ist, 
   - Konsolenbefehle in Spielen, die Sie hosten
 - **Spielwerte:** Tempo, Heilung, Waffenschaden und Gegner, für jeden Schwierigkeitsgrad. Geänderte Werte bekommen einen goldenen Rahmen, und eine Schaltfläche setzt sie alle zurück.
 - **Spieldateien:** zeigt, was geändert wurde, und legt die Originale zurück.
-- **Ihr Aussehen:** Designs Hell, Dunkel und AMOLED, Textgröße und Optionen für die Systemleiste.
+- **Ihr Aussehen:** Designs Hell, Dunkel und AMOLED, Textgröße, Bewegung (anfangs aus) und Optionen für die Systemleiste.
 
 **Alles ist anfangs aus.** Jeder Schalter ist beim ersten Öffnen aus, und nichts im Spiel wird geändert, bis Sie etwas einschalten.
 
@@ -58,7 +62,7 @@ Freunde brauchen einen Weg zu Ihrem PC. Ein Tunnel wie [playit.gg](https://playi
 1. Richten Sie einen UDP-Tunnel zu Port 27015 auf Ihrem PC ein.
 2. Öffnen Sie in der App **Einstellungen → Beitrittsadresse**, geben Sie Adresse und Port des Tunnels ein und drücken Sie **Speichern**. Eine bloße IP-Adresse wird nicht angenommen, damit Sie Ihre nicht versehentlich weitergeben.
 3. Wählen Sie eine Karte und drücken Sie **Karte hosten**. Warten Sie, bis Sie auf der Karte stehen.
-4. Drücken Sie **Beitrittszeile kopieren** und senden Sie die Zeile an Ihren Freund, der sie in die Konsole des Spiels einfügt (Taste ~).
+4. Drücken Sie **Beitrittszeile kopieren** und senden Sie die Zeile an Ihren Freund, der sie in die Konsole des Spiels einfügt (Taste ~). Ein Freund mit dieser App kann stattdessen einen Einladungscode nutzen: Drücken Sie **Einladung kopieren**, und er fügt ihn unter **Beitreten** ein. Der Code enthält Ihre Beitrittsadresse, die Karte und welche Cheats an sind, nie Ihre IP-Adresse.
 
 Ihre Freunde brauchen ebenfalls Cry of Fear, aber nicht diese App. Das Spiel wird mit `sv_lan 1` gestartet und erscheint dadurch nicht in der öffentlichen Serverliste.
 
@@ -126,7 +130,7 @@ Das Spiel wird über Steam gefunden, in jedem Bibliotheksordner. Wird es nicht g
 - Windows 10 / 11 (64-Bit). Die App hat keine Linux- oder Android-Version.
 - Das Spiel sperrt `god` und `noclip` im Koop.
 - Ein Hobbyprojekt, bereitgestellt wie es ist, ohne Gewährleistung.
-- Einen Fehler gefunden? [Erstellen Sie ein Issue](../../issues/new/choose) (persönliche Daten bitte weglassen). Ein Sicherheitsproblem? Siehe [SECURITY.md](.github/SECURITY.md).
+- Einen Fehler gefunden? [Erstellen Sie ein Issue](../../issues/new/choose) (persönliche Daten bitte weglassen). Ein Sicherheitsproblem? Siehe [SECURITY.md](.github/SECURITY.md). In der App: **Einstellungen → Idee vorschlagen oder Fehler melden** (öffnet diese Seite; die App selbst sendet nichts).
 
 ## Was sich geändert hat
 

@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > 이 페이지는 기계 번역되었으며 오류가 있을 수 있습니다. 영어 페이지가 기준입니다: [README.md](README.md)
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="협동 플레이"></a><br><b>협동 플레이</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="치트"></a><br><b>치트</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="설정"></a><br><b>설정</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="밝은 테마"></a><br><b>밝은 테마</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="참가"></a><br><b>참가</b></td></tr>
 </table>
 
 ## 기능
 
 - **협동 플레이:** 첫 번째와 두 번째 캠페인의 맵 42개와 검색 상자. **맵 호스트**를 누르면 고른 맵에서 게임이 시작되며, 최대 4명까지 플레이할 수 있습니다.
+- **참가:** 친구의 초대 코드를 붙여넣고 **게임 참가**를 누르세요. 게임 파일은 아무것도 바뀌지 않습니다. **마지막 게임에 다시 참가**로 돌아갈 수 있습니다.
 - **싱글 플레이:** 게임의 메인 메뉴를 엽니다.
 - **치트, 모두 꺼짐:**
   - 무한 스태미나
@@ -47,7 +51,7 @@
   - 내가 호스트하는 게임의 콘솔 명령어
 - **게임 수치:** 난이도별 속도, 회복량, 무기 피해량, 적 수치. 변경한 값에는 금색 테두리가 생기며, 버튼 하나로 모두 되돌릴 수 있습니다.
 - **게임 파일:** 무엇이 변경되었는지 보여 주고 원본을 되돌립니다.
-- **나만의 모양:** 밝은 테마, 어두운 테마, AMOLED 테마, 글꼴 크기, 트레이 옵션.
+- **나만의 모양:** 밝은 테마, 어두운 테마, AMOLED 테마, 글꼴 크기, 움직임(처음에는 꺼짐), 트레이 옵션.
 
 **모든 것이 꺼진 상태로 시작됩니다.** 처음 열 때 모든 스위치가 꺼져 있으며, 무언가를 켜기 전까지 게임은 아무것도 변경되지 않습니다.
 
@@ -58,7 +62,7 @@
 1. 내 PC의 27015 포트로 연결되는 UDP 터널을 설정합니다.
 2. 앱에서 **설정 → 참가 주소**를 열고, 터널에서 받은 주소와 포트를 입력한 다음 **저장**을 누릅니다. 실수로 내 IP 주소를 공유하지 않도록 IP 주소만은 입력할 수 없습니다.
 3. 맵을 고르고 **맵 호스트**를 누릅니다. 맵에 들어갈 때까지 기다립니다.
-4. **참가 명령 복사**를 누르고 친구에게 보냅니다. 친구는 그것을 게임 콘솔(~ 키)에 붙여넣습니다.
+4. **참가 명령 복사**를 누르고 친구에게 보냅니다. 친구는 그것을 게임 콘솔(~ 키)에 붙여넣습니다. 이 앱이 있는 친구는 초대 코드를 대신 쓸 수 있습니다. **초대 복사**를 눌러 보내면 친구가 **참가**에 붙여넣습니다. 코드에는 참가 주소, 맵, 켜진 치트만 들어 있고 IP 주소는 절대 들어 있지 않습니다.
 
 친구에게도 Cry of Fear가 필요하지만 이 앱은 필요 없습니다. 게임은 `sv_lan 1`로 시작되므로 공개 서버 목록에 나타나지 않습니다.
 
@@ -126,7 +130,7 @@
 - Windows 10 / 11 (64-bit). Linux 및 Android 버전은 없습니다.
 - 협동 플레이에서는 게임이 `god`와 `noclip`을 차단합니다.
 - 취미 프로젝트로, 있는 그대로 제공되며 보증이 없습니다.
-- 버그를 발견하셨나요? [이슈를 열어 주세요](../../issues/new/choose)(개인 정보는 포함하지 마세요). 보안 문제인가요? [SECURITY.md](.github/SECURITY.md)를 참조하세요.
+- 버그를 발견하셨나요? [이슈를 열어 주세요](../../issues/new/choose)(개인 정보는 포함하지 마세요). 보안 문제인가요? [SECURITY.md](.github/SECURITY.md)를 참조하세요. 앱에서는 **설정 → 아이디어 제안 또는 버그 신고** (이 페이지가 열리며, 앱 자체는 아무것도 보내지 않습니다).
 
 ## 변경 사항
 

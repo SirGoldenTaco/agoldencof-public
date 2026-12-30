@@ -3,7 +3,7 @@ const $ = (i) => document.getElementById(i), all = (s) => [...document.querySele
 let I, camp = 1, pick = "", files = null, working = false;
 const say = (t, c) => { $("msg").textContent = t || ""; $("msg").className = "msg " + (c || ""); };
 const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch {} } };
-function theme(t) { const own = ["dark", "light", "amoled"].includes(t); if (!own) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"; document.documentElement.dataset.t = t; if (own) store.set("agolden-theme", t); all("[data-theme]").forEach((b) => b.classList.toggle("on", b.dataset.theme === t)); }
+function theme(t) { const own = ["dark", "light", "amoled"].includes(t); if (!own) t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"; document.documentElement.dataset.t = t; document.documentElement.dataset.agtheme = t; if (own) store.set("agolden-theme", t); all("[data-theme]").forEach((b) => b.classList.toggle("on", b.dataset.theme === t)); }
 let zoom = 1; function size(z) { zoom = Math.min(2, Math.max(.8, Math.round(z * 10) / 10)) || 1; cof.zoom(zoom); $("tz").textContent = Math.round(zoom * 100) + "%"; store.set("agolden-textsize", zoom); }
 function tab(t) { all("[data-tab]").forEach((b) => { const on = b.dataset.tab === t; b.classList.toggle("on", on); b.setAttribute("aria-selected", on); $("p-" + b.dataset.tab).hidden = !on; }); say(""); }
 function draw() {
@@ -11,7 +11,17 @@ function draw() {
   all("[data-camp]").forEach((b) => b.classList.toggle("on", !q && +b.dataset.camp === camp));
   $("maps").replaceChildren(...list.map((m) => { const b = document.createElement("button"), s = document.createElement("small"); b.textContent = m.n + ". " + m.name; s.append(m.file, ...(m.chapter ? [" · Chapter " + m.chapter] : [])); b.append(s); b.setAttribute("aria-pressed", m.file === pick); b.onclick = () => { pick = m.file; draw(); }; return b; }));
   if (!list.length) $("maps").textContent = "No map matches.";
-  const p = I.maps.find((m) => m.file === pick); $("host").textContent = "Host map " + p.n + ": " + p.name;
+  const p = I.maps.find((m) => m.file === pick); $("host").textContent = "Host map " + p.n + ": " + p.name; showCode();
+}
+/* ---- invite codes */
+async function showCode() { const m = pick, r = await cof.invite({ map: m }); if (m !== pick) return; $("code").value = r.ok ? r.code : ""; $("copyCode").disabled = !r.ok;
+  $("codeNote").textContent = r.ok ? "Holds your join address, the map picked above and which cheats are on. Never your IP address. Anyone with the code can try to join." : r.error; }
+let inv = null, readNo = 0;
+const mapName = (f) => { const m = I.maps.find((x) => x.file === f); return m ? m.n + ". " + m.name : "Not given"; };
+function showInvite(r, typed) {
+  inv = r && r.ok ? r : null; $("ji").hidden = !inv; $("je").textContent = r && !r.ok ? r.error : ""; $("jc").setAttribute("aria-invalid", !!(r && !r.ok));
+  if (!inv) return; if (!typed) $("jc").value = r.code; $("ja").textContent = r.join; $("jm").textContent = mapName(r.map); $("jw").textContent = I.settings.width + " x " + I.settings.height;
+  const on = [["stamina", "Infinite stamina"], ["ammo", "Infinite ammo and syringes"], ["weapons", "Better starting weapons"], ["values", "Changed game values"]].filter(([k]) => r.on[k]).map((x) => x[1]); lines($("jh"), on.length ? on : ["No cheats"]);
 }
 async function state() { if (document.hidden) return; const s = await cof.state(); $("gs").textContent = { off: "not running", on: "running", frozen: "not responding" }[s]; $("gs").className = s === "frozen" ? "bad" : s === "on" ? "good" : ""; }
 const SW = [["stamina", "Infinite stamina"], ["ammo", "Infinite ammo and syringes"], ["weapons", "Better starting weapons (co-op maps)"], ["dialogue", "Skip the opening dialogue (co-op)"], ["memory", "4 GB memory setting"], ["console", "Console commands in games you host"]];
@@ -21,7 +31,7 @@ async function check() {
   const on = SW.filter(([k]) => files.on[k]).map((x) => x[1]), t = { edited: "Edited files installed", original: "Original files installed", mixed: "Some files were changed by something else", unknown: "Game not found" }[files.kind];
   $("fs").textContent = $("fd").textContent = t;
   lines($("fo"), files.kind === "original" ? ["The game is as Steam installed it."] : files.kind === "unknown" ? ["Cry of Fear wasn't found. Choose its folder in Settings."] : [...on.map((x) => "On: " + x), files.changed ? files.changed + " game values changed" : "", files.other.length ? "Not recognised: " + files.other.slice(0, 8).join(", ") : "", files.part.length ? "Only partly installed: " + files.part.join(", ") : ""]);
-  lines($("soloNote"), [files.on.stamina ? "Infinite stamina is on." : "Infinite stamina is off.", files.on.ammo ? "Infinite ammo and syringes are on." : "Infinite ammo and syringes are off.", "Change them in Cheats."]);
+  showCode(); lines($("soloNote"), [files.on.stamina ? "Infinite stamina is on." : "Infinite stamina is off.", files.on.ammo ? "Infinite ammo and syringes are on." : "Infinite ammo and syringes are off.", "Change them in Cheats."]);
   $("sw").replaceChildren(...SW.map(([k, name]) => { const l = document.createElement("label"), c = document.createElement("input"); l.className = "tg"; c.type = "checkbox"; c.dataset.cheat = k; c.checked = !!files.on[k]; c.disabled = working; c.onchange = () => act(async () => { const r = await cof.cheat({ key: k, on: c.checked }); await check(); return r; }, "Changing the game files...", name + (c.checked ? " is on." : " is off.")); l.append(c, name); return l; }));
 }
 /* ---- the game's own values (skill.cfg) */
@@ -40,7 +50,7 @@ function drawVals() {
 async function loadVals() { vals = (await cof.values()) || []; edit = {}; drawVals(); }
 const saveVals = (o, text) => act(async () => { const r = await cof.setValues(o); if (r.ok) { await loadVals(); await check(); } return r; }, "Saving...", text);
 async function act(fn, busyText, okText) {
-  if (working) return; working = true; const b = [$("host"), $("solo"), $("rest"), $("vs"), $("vd"), ...all("[data-cheat]"), ...all("[data-up]"), $("force")]; b.forEach((x) => x.disabled = true); say(busyText);
+  if (working) return; working = true; const b = [$("host"), $("solo"), $("joinGo"), $("again2"), $("rest"), $("vs"), $("vd"), ...all("[data-cheat]"), ...all("[data-up]"), $("force")]; b.forEach((x) => x.disabled = true); say(busyText);
   try { const r = await fn(); if (r.ok) say(okText, "good"); else if (r.cancelled) say(""); else say((r.error === "http-404" ? "No release was found." : r.error) || ("No copy of the original, so not restored: " + (r.failed || []).join(", ")), "bad"); } finally { working = false; b.concat(all("[data-cheat]")).forEach((x) => x.disabled = false); state(); }
 }
 (async () => {
@@ -54,6 +64,13 @@ async function act(fn, busyText, okText) {
   $("solo").onclick = () => act(() => cof.start(""), "Starting the game...", "The game is starting. Choose New game or Load game.");
   $("rest").onclick = () => act(async () => { const r = await cof.restore(); if (!r.cancelled) { await check(); await loadVals(); } return r; }, "Restoring...", "All original files are back and checked.");
   $("copy").onclick = async () => { const r = await cof.copy(); say(r.ok ? "Copied. Your friend pastes it into the game's console." : r.error, r.ok ? "good" : "bad"); };
+  $("copyCode").onclick = async () => { const r = await cof.invite({ map: pick, copy: true }); say(r.ok ? "Copied. Send it to your friend privately." : r.error, r.ok ? "good" : "bad"); };
+  $("jc").oninput = async () => { const n = ++readNo, v = $("jc").value.trim(), r = v ? await cof.read(v) : null; if (n === readNo) showInvite(r, true); };
+  $("jp").onclick = async () => { ++readNo; const r = await cof.paste(); if (!r.ok) $("jc").value = ""; showInvite(r); };
+  const joinGame = (c) => act(async () => { const r = await cof.join(c); if (r.ok) { I.settings.invite = c; $("again2").hidden = false; } return r; }, "Starting the game...", "The game is starting and joins by itself. If you end up at the main menu, press Rejoin last game.");
+  $("joinGo").onclick = () => inv ? joinGame(inv.code) : showInvite({ ok: false, error: $("je").textContent || "Paste the host's invite code first." });
+  $("again2").hidden = !I.settings.invite; $("again2").onclick = async () => { showInvite(await cof.read(I.settings.invite)); if (inv) joinGame(inv.code); };
+  $("jsize").onclick = () => tab("set");
   $("again").onclick = () => { check(); loadVals(); };
   $("vq").oninput = $("vc").onchange = drawVals;
   $("vs").onclick = () => { const o = Object.fromEntries(vals.filter((v) => cur(v) !== v.now).map((v) => [v.key, cur(v)])); if (!Object.keys(o).length) return say("No values were changed."); saveVals(o, "Saved. They apply the next time a map loads."); };
@@ -64,7 +81,7 @@ async function act(fn, busyText, okText) {
     if (!r.available) return say("You have the newest version.", "good"); if ($("now").checked) return put(); say("Version " + r.latest + " is available. Press Force update in Settings to install it."); });
   $("force").onclick = put;
   $("cmds").append(...[["god", "No damage (single-player)"], ["noclip", "Walk through walls (single-player)"], ["notarget", "Enemies ignore you (single-player)"], ["impulse 101", "Weapons and ammo"], ["sv_gravity 400", "Low gravity"], ["sv_gravity 800", "Normal gravity"]].map(([c, t]) => { const b = document.createElement("button"); b.textContent = t; { const k = document.createElement("small"); k.textContent = " " + c; k.translate = false; k.className = "dim"; b.append(k); } b.onclick = async () => { await cof.copy(c); say("Copied " + c + ".", "good"); }; return b; }));
-  const keep = async (o) => { const r = await cof.save(o); say(r.ok ? "Saved. It's used the next time you start the game." : r.error, r.ok ? "good" : "bad"); };
+  const keep = async (o) => { const r = await cof.save(o); if (r.ok) { I.settings = r.settings; showCode(); showInvite(inv, true); } say(r.ok ? "Saved. It's used the next time you start the game." : r.error, r.ok ? "good" : "bad"); };
   $("saveSize").onclick = () => keep({ width: +$("w").value, height: +$("h").value }); $("saveJoin").onclick = () => keep({ join: $("join").value.trim() });
   $("gf").textContent = I.game || "-"; $("pickFolder").onclick = () => act(async () => { const r = await cof.folder(); if (r.ok) { $("gf").textContent = r.folder; await check(); await loadVals(); } return r; }, "", "Saved.");
   if (window.agI18n && agI18n.many) { $("langCard").hidden = false; const showLangs = () => { const q = $("lq").value.trim().toLowerCase();

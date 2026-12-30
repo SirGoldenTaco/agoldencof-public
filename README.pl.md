@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > Ta strona została przetłumaczona maszynowo i może zawierać błędy. Wersją odniesienia jest strona po angielsku: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@ Aplikacja otwiera się w języku Twojego urządzenia, jeśli go obsługuje, w pr
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="Kooperacja"></a><br><b>Kooperacja</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="Kody"></a><br><b>Kody</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="Ustawienia"></a><br><b>Ustawienia</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="Jasny motyw"></a><br><b>Jasny motyw</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="Dołącz"></a><br><b>Dołącz</b></td></tr>
 </table>
 
 ## Co robi
 
 - **Kooperacja:** 42 mapy z pierwszej i drugiej kampanii, z polem wyszukiwania. **Hostuj mapę** uruchamia grę na wybranej mapie, dla maksymalnie 4 graczy.
+- **Dołącz:** wklej kod zaproszenia od znajomego i naciśnij **Dołącz do gry**. W plikach twojej gry nic się nie zmienia. **Dołącz ponownie do ostatniej gry** zabierze cię z powrotem.
 - **Tryb jednoosobowy:** otwiera menu główne gry.
 - **Kody, wszystkie wyłączone:**
   - nieskończona wytrzymałość
@@ -47,7 +51,7 @@ Aplikacja otwiera się w języku Twojego urządzenia, jeśli go obsługuje, w pr
   - polecenia konsoli w grach, które hostujesz
 - **Wartości gry:** szybkość, leczenie, obrażenia broni i wrogowie, dla każdego poziomu trudności. Zmienione wartości dostają złotą ramkę, a jeden przycisk przywraca je wszystkie.
 - **Pliki gry:** pokazuje, co zostało zmienione, i przywraca oryginały.
-- **Twój wygląd:** motywy Jasny, Ciemny i AMOLED, rozmiar tekstu i opcje zasobnika systemowego.
+- **Twój wygląd:** motywy Jasny, Ciemny i AMOLED, rozmiar tekstu, ruch (na początku wyłączony) i opcje zasobnika systemowego.
 
 **Na początku wszystko jest wyłączone.** Przy pierwszym otwarciu każdy przełącznik jest wyłączony i nic w grze się nie zmienia, dopóki czegoś nie włączysz.
 
@@ -58,7 +62,7 @@ Znajomi muszą mieć jak dotrzeć do Twojego komputera. Tunel, na przykład [pla
 1. Skonfiguruj tunel UDP do portu 27015 na swoim komputerze.
 2. W aplikacji otwórz **Ustawienia → Adres dołączania**, wpisz adres i port podane przez tunel i naciśnij **Zapisz**. Sam adres IP nie jest przyjmowany, aby nie udostępnić Twojego przez pomyłkę.
 3. Wybierz mapę i naciśnij **Hostuj mapę**. Poczekaj, aż staniesz na mapie.
-4. Naciśnij **Kopiuj polecenie dołączenia** i wyślij je znajomemu, który wklei je w konsoli gry (klawisz ~).
+4. Naciśnij **Kopiuj polecenie dołączenia** i wyślij je znajomemu, który wklei je w konsoli gry (klawisz ~). Znajomy, który ma tę aplikację, może zamiast tego użyć kodu zaproszenia: naciśnij **Kopiuj zaproszenie**, a on wklei go w **Dołącz**. Kod zawiera twój adres dołączania, mapę i włączone kody, nigdy twój adres IP.
 
 Znajomi też potrzebują Cry of Fear, ale nie tej aplikacji. Gra jest uruchamiana z `sv_lan 1`, dzięki czemu nie trafia na publiczną listę serwerów.
 
@@ -126,7 +130,7 @@ Gra jest znajdowana przez Steam, w dowolnym folderze biblioteki. Jeśli nie zost
 - Windows 10 / 11 (64-bit). Aplikacja nie ma wersji na Linux ani Android.
 - Gra blokuje `god` i `noclip` w kooperacji.
 - Projekt hobbystyczny, dostarczany bez zmian i bez gwarancji.
-- Znalazłeś błąd? [Otwórz zgłoszenie](../../issues/new/choose) (nie umieszczaj w nim danych osobowych). Problem bezpieczeństwa? Zobacz [SECURITY.md](.github/SECURITY.md).
+- Znalazłeś błąd? [Otwórz zgłoszenie](../../issues/new/choose) (nie umieszczaj w nim danych osobowych). Problem bezpieczeństwa? Zobacz [SECURITY.md](.github/SECURITY.md). W aplikacji: **Ustawienia → Zaproponuj pomysł lub zgłoś błąd** (otwiera tę stronę; sama aplikacja niczego nie wysyła).
 
 ## Co się zmieniło
 

@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > Esta página foi traduzida automaticamente e pode conter erros. A página em inglês é a referência: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@ O app abre no idioma do seu dispositivo, se disponível, ou em inglês caso cont
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="Co-op"></a><br><b>Co-op</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="Trapaças"></a><br><b>Trapaças</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="Configurações"></a><br><b>Configurações</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="Tema claro"></a><br><b>Tema claro</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="Entrar"></a><br><b>Entrar</b></td></tr>
 </table>
 
 ## O que ele faz
 
 - **Co-op:** 42 mapas da primeira e da segunda campanha, com uma caixa de pesquisa. **Hospedar mapa** inicia o jogo no que você escolheu, para até 4 jogadores.
+- **Entrar:** cole o código de convite de um amigo e pressione **Entrar no jogo**. Nada muda nos arquivos do seu jogo. **Voltar ao último jogo** leva você de volta.
 - **Um jogador:** abre o menu principal do jogo.
 - **Trapaças, todas desativadas:**
   - fôlego infinito
@@ -47,7 +51,7 @@ O app abre no idioma do seu dispositivo, se disponível, ou em inglês caso cont
   - comandos do console nas partidas que você hospeda
 - **Valores do jogo:** velocidade, cura, dano das armas e inimigos, para cada dificuldade. Os valores alterados ganham uma borda dourada, e um só botão volta todos ao normal.
 - **Arquivos do jogo:** mostra o que foi alterado e coloca os originais de volta.
-- **Seu visual:** temas Claro, Escuro e AMOLED, tamanho do texto e opções da bandeja.
+- **Seu visual:** temas Claro, Escuro e AMOLED, tamanho do texto, movimento (desativado no início) e opções da bandeja.
 
 **Tudo começa desligado.** Todas as chaves estão desligadas na primeira vez que você abre o app, e nada no jogo é alterado até você ativar algo.
 
@@ -58,7 +62,7 @@ Os amigos precisam de um jeito de chegar ao seu PC. Um túnel como o [playit.gg]
 1. Configure um túnel UDP para a porta 27015 do seu PC.
 2. No app, abra **Configurações → Endereço de conexão**, digite o endereço e a porta que o túnel forneceu e pressione **Salvar**. Um endereço IP sozinho não é aceito, então o seu não pode ser compartilhado por engano.
 3. Escolha um mapa e pressione **Hospedar mapa**. Espere até estar dentro do mapa.
-4. Pressione **Copiar linha de conexão** e envie para seu amigo, que cola no console do jogo (a tecla ~).
+4. Pressione **Copiar linha de conexão** e envie para seu amigo, que cola no console do jogo (a tecla ~). Um amigo que tem este app pode usar um código de convite: pressione **Copiar convite**, e ele o cola em **Entrar**. O código contém seu endereço de entrada, o mapa e quais trapaças estão ativadas, nunca seu endereço IP.
 
 Seus amigos também precisam do Cry of Fear, mas não deste app. O jogo é iniciado com `sv_lan 1`, o que o mantém fora da lista pública de servidores.
 
@@ -126,7 +130,7 @@ O jogo é encontrado pelo Steam, em qualquer pasta de biblioteca. Se ele não fo
 - Windows 10 / 11 (64-bit). O app não tem versão para Linux nem Android.
 - O jogo bloqueia `god` e `noclip` em co-op.
 - Um projeto de hobby, fornecido como está, sem garantia.
-- Encontrou um bug? [Abra uma issue](../../issues/new/choose) (mantenha detalhes pessoais fora dela). Um problema de segurança? Veja [SECURITY.md](.github/SECURITY.md).
+- Encontrou um bug? [Abra uma issue](../../issues/new/choose) (mantenha detalhes pessoais fora dela). Um problema de segurança? Veja [SECURITY.md](.github/SECURITY.md). No app: **Configurações → Sugerir uma ideia ou relatar um bug** (abre esta página; o app em si não envia nada).
 
 ## O que mudou
 

@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > このページは機械翻訳されており、誤りが含まれている可能性があります。英語のページが基準です: [README.md](README.md)
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="協力プレイ"></a><br><b>協力プレイ</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="チート"></a><br><b>チート</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="設定"></a><br><b>設定</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="ライトテーマ"></a><br><b>ライトテーマ</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="参加"></a><br><b>参加</b></td></tr>
 </table>
 
 ## 機能
 
 - **協力プレイ:** 第1・第2キャンペーンの 42 マップを、検索ボックス付きで表示します。**マップをホスト**を押すと、選んだマップでゲームが起動します。最大 4 人でプレイできます。
+- **参加:** フレンドの招待コードを貼り付けて**ゲームに参加**を押します。あなたのゲームファイルは何も変わりません。**前回のゲームに再参加**で戻れます。
 - **シングルプレイ:** ゲームのメインメニューを開きます。
 - **チート（すべて初期状態はオフ）:**
   - スタミナ無限
@@ -47,7 +51,7 @@
   - 自分がホストするゲームでのコンソールコマンド
 - **ゲームの数値:** 速度、回復量、武器ダメージ、敵の数値を難易度ごとに設定できます。変更した数値には金色の枠が付き、ボタン1つですべて標準に戻せます。
 - **ゲームファイル:** 何が変更されたかを表示し、元のファイルに戻します。
-- **外観:** ライト、ダーク、AMOLED のテーマ、テキストサイズ、トレイのオプション。
+- **外観:** ライト、ダーク、AMOLED のテーマ、テキストサイズ、動き（初期状態はオフ）、トレイのオプション。
 
 **最初はすべてオフです。** 初めて開いたときはどのスイッチもオフで、何かをオンにするまでゲームは一切変更されません。
 
@@ -58,7 +62,7 @@
 1. PC のポート 27015 への UDP トンネルを設定します。
 2. アプリで **設定 → 参加用アドレス**を開き、トンネルから発行されたアドレスとポートを入力して、**保存**を押します。自分の IP アドレスを誤って共有しないよう、IP アドレスそのものは入力できません。
 3. マップを選んで**マップをホスト**を押します。自分がマップ内に立てる状態になるまで待ちます。
-4. **参加コマンドをコピー**を押してフレンドに送ります。フレンドはそれをゲームのコンソール（~ キー）に貼り付けます。
+4. **参加コマンドをコピー**を押してフレンドに送ります。フレンドはそれをゲームのコンソール（~ キー）に貼り付けます。このアプリを持っているフレンドは、代わりに招待コードを使えます。**招待をコピー**を押して送り、フレンドは**参加**に貼り付けます。コードに含まれるのは参加アドレス、マップ、オンのチートだけで、IP アドレスは含まれません。
 
 フレンドにも Cry of Fear が必要ですが、このアプリは不要です。ゲームは `sv_lan 1` で起動するため、公開サーバーリストには表示されません。
 
@@ -126,7 +130,7 @@
 - Windows 10 / 11 (64ビット)。Linux 版と Android 版はありません。
 - 協力プレイでは、`god` と `noclip` はゲーム側でブロックされます。
 - 趣味のプロジェクトであり、現状のまま提供され、保証はありません。
-- バグを発見しましたか？ [Issueを開く](../../issues/new/choose)（個人情報を含めないでください）。セキュリティ上の問題がありますか？ [SECURITY.md](.github/SECURITY.md) を参照してください。
+- バグを発見しましたか？ [Issueを開く](../../issues/new/choose)（個人情報を含めないでください）。セキュリティ上の問題がありますか？ [SECURITY.md](.github/SECURITY.md) を参照してください。アプリ内では **設定 → アイデアの提案・不具合の報告** から（このページが開きます。アプリ自体は何も送信しません）。
 
 ## 変更点
 

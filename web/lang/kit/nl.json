@@ -1,4 +1,15 @@
 {
+ "Suggest or report a bug": "Idee voorstellen of bug melden",
+ "Opens this app's page on GitHub in your browser. You write it and send it there; the app itself sends nothing.": "Opent de GitHub-pagina van deze app in je browser. Je schrijft en verstuurt het daar; de app zelf verstuurt niets.",
+ "Suggest an idea": "Idee voorstellen",
+ "Report a bug": "Bug melden",
+ "Filled in when you report a bug: {1}. What you post there is public, and it needs a free GitHub account.": "Ingevuld als je een bug meldt: {1}. Wat je daar plaatst is openbaar, en je hebt een gratis GitHub-account nodig.",
+ "Get aGoldenHub": "Download aGoldenHub",
+ "More aGolden apps": "Meer aGolden apps",
+ "Hide the bar (Settings brings it back)": "Verberg de balk (Instellingen om terug te brengen)",
+ "aGoldenHub keeps all your aGolden apps in one place: installing, versions and updates.": "aGoldenHub houdt al je aGolden apps op één plek: installeren, versies en updates.",
+ "Show the aGoldenHub bar at the bottom of the app": "Toon de aGoldenHub-balk onderin de app",
+ "It goes through the other aGolden apps, with the button to get aGoldenHub.": "Deze gaat door de andere aGolden-apps, met de knop om aGoldenHub te downloaden.",
  "Language": "Taal",
  "Display": "Weergave",
  "Light": "Licht",
@@ -73,6 +84,7 @@
  "off": "uit",
  "Settings": "Instellingen",
  "folder": "map",
+ "Off": "Uit",
  "A small black command window titled \"Resetting {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the Settings folder (the app can't delete it while it's using it), opens the app again, and closes by itself.": "Na het sluiten van de app opent een paar seconden een klein zwart opdrachtvenster met de titel \"{1} wordt teruggezet…\". Het is de eigen opdrachtprompt van Windows, gestart door de app: hij wacht tot de app gesloten is, verwijdert de map Settings (de app kan die niet verwijderen zolang hij hem gebruikt), opent de app opnieuw en sluit vanzelf.",
  "A small black command window titled \"Removing {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the folders listed above (the app can't delete them while it's running), says it's done, and closes by itself.": "Na het sluiten van de app opent een paar seconden een klein zwart opdrachtvenster met de titel \"{1} wordt verwijderd…\". Het is de eigen opdrachtprompt van Windows, gestart door de app: hij wacht tot de app gesloten is, verwijdert de mappen hierboven (de app kan die niet verwijderen zolang hij draait), meldt dat hij klaar is en sluit vanzelf.",
  "its settings": "zijn instellingen",
@@ -105,5 +117,12 @@
  "The internet is off in this app (Settings → AI and Internet).": "Internet staat uit in deze app (Instellingen → AI/Internet).",
  "Don't ask again": "Niet meer vragen",
  "Settings groups": "Instellingsgroepen",
- "Bring settings from another aGolden app": "Importeer instellingen van een andere aGolden-app"
+ "Bring settings from another aGolden app": "Importeer instellingen van een andere aGolden-app",
+ "Motion": "Beweging",
+ "Full": "Volledig",
+ "Calm": "Rustig",
+ "Off by itself while your system's own animations are off.": "Vanzelf uit zolang de animaties van je systeem uit staan.",
+ "Minimize": "Minimaliseren",
+ "Maximize": "Maximaliseren",
+ "Close": "Sluiten"
 }

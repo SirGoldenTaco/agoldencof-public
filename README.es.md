@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > Esta página se tradujo automáticamente y puede contener errores. La página en inglés es la referencia: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@ La app se abre en el idioma de tu dispositivo si lo tiene, y en inglés en caso 
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="Cooperativo"></a><br><b>Cooperativo</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="Trucos"></a><br><b>Trucos</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="Ajustes"></a><br><b>Ajustes</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="Tema claro"></a><br><b>Tema claro</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="Unirse"></a><br><b>Unirse</b></td></tr>
 </table>
 
 ## Qué hace
 
 - **Cooperativo:** 42 mapas de la primera y la segunda campaña, con un cuadro de búsqueda. **Alojar mapa** inicia el juego en el que elegiste, para un máximo de 4 jugadores.
+- **Unirse:** pega el código de invitación de un amigo y pulsa **Unirse a la partida**. Nada cambia en los archivos de tu juego. **Volver a la última partida** te lleva de vuelta.
 - **Un jugador:** abre el menú principal del juego.
 - **Trucos, todos desactivados:**
   - resistencia infinita
@@ -47,7 +51,7 @@ La app se abre en el idioma de tu dispositivo si lo tiene, y en inglés en caso 
   - comandos de consola en las partidas que alojas
 - **Valores del juego:** velocidad, curación, daño de las armas y enemigos, para cada dificultad. Los valores cambiados tienen un borde dorado, y un solo botón los devuelve todos a lo normal.
 - **Archivos del juego:** muestra qué se cambió y devuelve los originales a su sitio.
-- **Tu estilo:** temas Claro, Oscuro y AMOLED, tamaño del texto y opciones de la bandeja.
+- **Tu estilo:** temas Claro, Oscuro y AMOLED, tamaño del texto, movimiento (desactivado al principio) y opciones de la bandeja.
 
 **Todo empieza apagado.** Cada interruptor está desactivado la primera vez que la abres, y no se cambia nada en el juego hasta que actives algo.
 
@@ -58,7 +62,7 @@ Tus amigos necesitan una forma de llegar a tu PC. Un túnel como [playit.gg](htt
 1. Configura un túnel UDP hacia el puerto 27015 de tu PC.
 2. En la app, abre **Ajustes → Dirección de conexión**, escribe la dirección y el puerto que te dio el túnel y pulsa **Guardar**. No se acepta una dirección IP sola, así que la tuya no se puede compartir por error.
 3. Elige un mapa y pulsa **Alojar mapa**. Espera hasta estar dentro del mapa.
-4. Pulsa **Copiar línea de conexión** y envíasela a tu amigo, que la pega en la consola del juego (la tecla ~).
+4. Pulsa **Copiar línea de conexión** y envíasela a tu amigo, que la pega en la consola del juego (la tecla ~). Un amigo que tenga esta app puede usar un código de invitación: pulsa **Copiar invitación** y él lo pega en **Unirse**. El código contiene tu dirección para unirse, el mapa y qué trucos están activados, nunca tu dirección IP.
 
 Tus amigos también necesitan Cry of Fear, pero no esta app. El juego se inicia con `sv_lan 1`, lo que lo mantiene fuera de la lista pública de servidores.
 
@@ -126,7 +130,7 @@ El juego se encuentra a través de Steam, en cualquier carpeta de biblioteca. Si
 - Windows 10 / 11 (64-bit). La app no tiene versión para Linux ni Android.
 - El juego bloquea `god` y `noclip` en cooperativo.
 - Un proyecto de afición, ofrecido tal cual, sin garantía.
-- ¿Encontraste un error? [Abre un issue](../../issues/new/choose) (no incluyas detalles personales). ¿Un problema de seguridad? Consulta [SECURITY.md](.github/SECURITY.md).
+- ¿Encontraste un error? [Abre un issue](../../issues/new/choose) (no incluyas detalles personales). ¿Un problema de seguridad? Consulta [SECURITY.md](.github/SECURITY.md). En la app: **Ajustes → Proponer una idea o informar de un error** (abre esta página; la app no envía nada).
 
 ## Qué cambió
 

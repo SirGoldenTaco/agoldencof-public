@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > Questa pagina è stata tradotta automaticamente e può contenere errori. La pagina in inglese è il riferimento: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@ L'app si apre nella lingua del tuo dispositivo, se disponibile, altrimenti in in
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="Co-op"></a><br><b>Co-op</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="Trucchi"></a><br><b>Trucchi</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="Impostazioni"></a><br><b>Impostazioni</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="Tema chiaro"></a><br><b>Tema chiaro</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="Unisciti"></a><br><b>Unisciti</b></td></tr>
 </table>
 
 ## Cosa fa
 
 - **Co-op:** 42 mappe della prima e della seconda campagna, con una casella di ricerca. **Ospita la mappa** avvia il gioco su quella che hai scelto, per un massimo di 4 giocatori.
+- **Unisciti:** incolla il codice d'invito di un amico e premi **Unisciti alla partita**. Nei file del tuo gioco non cambia nulla. **Rientra nell'ultima partita** ti riporta dentro.
 - **Giocatore singolo:** apre il menu principale del gioco.
 - **Trucchi, tutti disattivati:**
   - resistenza infinita
@@ -47,7 +51,7 @@ L'app si apre nella lingua del tuo dispositivo, se disponibile, altrimenti in in
   - comandi della console nelle partite che ospiti
 - **Valori di gioco:** velocità, cure, danni delle armi e nemici, per ogni difficoltà. I valori modificati hanno un bordo dorato, e un solo pulsante li riporta tutti alla normalità.
 - **File di gioco:** mostra cosa è stato modificato e rimette a posto gli originali.
-- **Il tuo aspetto:** temi Chiaro, Scuro e AMOLED, dimensione del testo e opzioni della tray.
+- **Il tuo aspetto:** temi Chiaro, Scuro e AMOLED, dimensione del testo, movimento (all'inizio disattivato) e opzioni della tray.
 
 **Tutto parte spento.** Ogni interruttore è disattivato la prima volta che apri l'app, e nel gioco non viene modificato nulla finché non attivi qualcosa.
 
@@ -58,7 +62,7 @@ Agli amici serve un modo per raggiungere il tuo PC. Un tunnel come [playit.gg](h
 1. Configura un tunnel UDP verso la porta 27015 del tuo PC.
 2. Nell'app, apri **Impostazioni → Indirizzo di connessione**, scrivi l'indirizzo e la porta che ti ha dato il tunnel e premi **Salva**. Un indirizzo IP da solo non è accettato, così il tuo non può essere condiviso per errore.
 3. Scegli una mappa e premi **Ospita la mappa**. Aspetta di essere dentro la mappa.
-4. Premi **Copia la riga di connessione** e inviala al tuo amico, che la incolla nella console del gioco (il tasto ~).
+4. Premi **Copia la riga di connessione** e inviala al tuo amico, che la incolla nella console del gioco (il tasto ~). Un amico che ha questa app può usare invece un codice d'invito: premi **Copia invito** e lui lo incolla in **Unisciti**. Il codice contiene il tuo indirizzo di accesso, la mappa e quali trucchi sono attivi, mai il tuo indirizzo IP.
 
 Anche ai tuoi amici serve Cry of Fear, ma non questa app. Il gioco viene avviato con `sv_lan 1`, che lo tiene fuori dall'elenco pubblico dei server.
 
@@ -126,7 +130,7 @@ Il gioco viene trovato tramite Steam, in qualsiasi cartella della libreria. Se n
 - Windows 10 / 11 (64-bit). L'app non ha una versione per Linux o Android.
 - Il gioco blocca `god` e `noclip` in co-op.
 - Un progetto hobbistico, fornito così com'è, senza garanzie.
-- Hai trovato un bug? [Apri un issue](../../issues/new/choose) (non includere dati personali). Un problema di sicurezza? Vedi [SECURITY.md](.github/SECURITY.md).
+- Hai trovato un bug? [Apri un issue](../../issues/new/choose) (non includere dati personali). Un problema di sicurezza? Vedi [SECURITY.md](.github/SECURITY.md). Nell'app: **Impostazioni → Suggerisci un'idea o segnala un bug** (apre questa pagina; l'app non invia nulla).
 
 ## Cosa è cambiato
 

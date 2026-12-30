@@ -1,4 +1,15 @@
 {
+ "Suggest or report a bug": "아이디어 제안 또는 버그 신고",
+ "Opens this app's page on GitHub in your browser. You write it and send it there; the app itself sends nothing.": "이 앱의 GitHub 페이지를 브라우저에서 엽니다. 작성과 전송은 그곳에서 하며, 앱 자체는 아무것도 보내지 않습니다.",
+ "Suggest an idea": "아이디어 제안",
+ "Report a bug": "버그 신고",
+ "Filled in when you report a bug: {1}. What you post there is public, and it needs a free GitHub account.": "버그를 신고할 때 채워지는 내용: {1}. 그곳에 올린 글은 공개되며, 무료 GitHub 계정이 필요합니다.",
+ "Get aGoldenHub": "aGoldenHub 받기",
+ "More aGolden apps": "더 많은 aGolden 앱",
+ "Hide the bar (Settings brings it back)": "바 숨기기 (설정에서 다시 표시)",
+ "aGoldenHub keeps all your aGolden apps in one place: installing, versions and updates.": "aGoldenHub은 aGolden 앱을 한 곳에 모아 설치, 버전 및 업데이트를 관리합니다.",
+ "Show the aGoldenHub bar at the bottom of the app": "앱 하단에 aGoldenHub 막대 표시",
+ "It goes through the other aGolden apps, with the button to get aGoldenHub.": "다른 aGolden 앱을 통해 aGoldenHub를 받을 수 있는 버튼이 있습니다.",
  "Language": "언어",
  "Display": "디스플레이",
  "Light": "밝은 테마",
@@ -73,6 +84,7 @@
  "off": "꺼짐",
  "Settings": "설정",
  "folder": "폴더",
+ "Off": "끔",
  "A small black command window titled \"Resetting {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the Settings folder (the app can't delete it while it's using it), opens the app again, and closes by itself.": "앱이 닫힌 후 \"{1} 초기화 중…\"이라는 제목의 작은 검은색 명령 창이 몇 초간 열립니다. 앱이 실행한 Windows 자체 명령 프롬프트입니다. 앱이 닫힐 때까지 기다렸다가 Settings 폴더를 삭제하고(앱은 사용 중에는 삭제할 수 없음), 앱을 다시 연 뒤 스스로 닫힙니다.",
  "A small black command window titled \"Removing {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the folders listed above (the app can't delete them while it's running), says it's done, and closes by itself.": "앱이 닫힌 후 \"{1} 제거 중…\"이라는 제목의 작은 검은색 명령 창이 몇 초간 열립니다. 앱이 실행한 Windows 자체 명령 프롬프트입니다. 앱이 닫힐 때까지 기다렸다가 위에 나열된 폴더를 삭제하고(앱은 실행 중에는 삭제할 수 없음), 완료되었다고 알린 뒤 스스로 닫힙니다.",
  "its settings": "설정",
@@ -105,5 +117,12 @@
  "The internet is off in this app (Settings → AI and Internet).": "이 앱에서 인터넷이 꺼져 있습니다(설정 → AI/인터넷).",
  "Don't ask again": "다시는 묻지 않기",
  "Settings groups": "설정 그룹",
- "Bring settings from another aGolden app": "다른 aGolden 앱에서 설정 가져오기"
+ "Bring settings from another aGolden app": "다른 aGolden 앱에서 설정 가져오기",
+ "Motion": "움직임",
+ "Full": "전체",
+ "Calm": "차분하게",
+ "Off by itself while your system's own animations are off.": "시스템 애니메이션이 꺼져 있는 동안에는 저절로 꺼집니다.",
+ "Minimize": "최소화",
+ "Maximize": "최대화",
+ "Close": "닫기"
 }

@@ -1,4 +1,15 @@
 {
+ "Suggest or report a bug": "Fikir öner veya hata bildir",
+ "Opens this app's page on GitHub in your browser. You write it and send it there; the app itself sends nothing.": "Bu uygulamanın GitHub sayfasını tarayıcınızda açar. Orada yazıp gönderirsiniz; uygulamanın kendisi hiçbir şey göndermez.",
+ "Suggest an idea": "Fikir öner",
+ "Report a bug": "Hata bildir",
+ "Filled in when you report a bug: {1}. What you post there is public, and it needs a free GitHub account.": "Hata bildirirken doldurulan: {1}. Orada paylaştıklarınız herkese açıktır ve ücretsiz bir GitHub hesabı gerekir.",
+ "Get aGoldenHub": "aGoldenHub'ı edin",
+ "More aGolden apps": "Daha fazla aGolden uygulaması",
+ "Hide the bar (Settings brings it back)": "Çubuğu gizle (Ayarlar geri getirir)",
+ "aGoldenHub keeps all your aGolden apps in one place: installing, versions and updates.": "aGoldenHub, tüm aGolden uygulamalarınızı tek bir yerde tutar: kurulum, sürümler ve güncellemeler.",
+ "Show the aGoldenHub bar at the bottom of the app": "aGoldenHub çubuğunu uygulamanın altında göster",
+ "It goes through the other aGolden apps, with the button to get aGoldenHub.": "Diğer aGolden uygulamaları üzerinden geçiyor, aGoldenHub'ı edinme butonuyla.",
  "Language": "Dil",
  "Display": "Görünüm",
  "Light": "Açık",
@@ -73,6 +84,7 @@
  "off": "kapalı",
  "Settings": "Ayarlar",
  "folder": "klasör",
+ "Off": "Kapalı",
  "A small black command window titled \"Resetting {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the Settings folder (the app can't delete it while it's using it), opens the app again, and closes by itself.": "Uygulama kapandıktan sonra birkaç saniyeliğine \"{1} sıfırlanıyor…\" başlıklı küçük siyah bir komut penceresi açılır. Bu, uygulamanın başlattığı Windows'un kendi komut istemidir: uygulamanın kapanmasını bekler, Settings klasörünü siler (uygulama onu kullanırken silemez), uygulamayı yeniden açar ve kendiliğinden kapanır.",
  "A small black command window titled \"Removing {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the folders listed above (the app can't delete them while it's running), says it's done, and closes by itself.": "Uygulama kapandıktan sonra birkaç saniyeliğine \"{1} kaldırılıyor…\" başlıklı küçük siyah bir komut penceresi açılır. Bu, uygulamanın başlattığı Windows'un kendi komut istemidir: uygulamanın kapanmasını bekler, yukarıda listelenen klasörleri siler (uygulama çalışırken onları silemez), bittiğini bildirir ve kendiliğinden kapanır.",
  "its settings": "ayarları",
@@ -105,5 +117,12 @@
  "The internet is off in this app (Settings → AI and Internet).": "Bu uygulamada internet kapalı (Ayarlar → AI/İnternet).",
  "Don't ask again": "Bir daha sorma",
  "Settings groups": "Ayarlar grupları",
- "Bring settings from another aGolden app": "Başka bir aGolden uygulamasından ayarları getirin"
+ "Bring settings from another aGolden app": "Başka bir aGolden uygulamasından ayarları getirin",
+ "Motion": "Hareket",
+ "Full": "Tam",
+ "Calm": "Sakin",
+ "Off by itself while your system's own animations are off.": "Sisteminin animasyonları kapalıyken kendiliğinden kapanır.",
+ "Minimize": "Simge durumuna küçült",
+ "Maximize": "Ekranı kapla",
+ "Close": "Kapat"
 }

@@ -1,4 +1,15 @@
 {
+ "Suggest or report a bug": "Idee vorschlagen oder Fehler melden",
+ "Opens this app's page on GitHub in your browser. You write it and send it there; the app itself sends nothing.": "Öffnet die GitHub-Seite dieser App in Ihrem Browser. Sie schreiben und senden es dort; die App selbst sendet nichts.",
+ "Suggest an idea": "Idee vorschlagen",
+ "Report a bug": "Fehler melden",
+ "Filled in when you report a bug: {1}. What you post there is public, and it needs a free GitHub account.": "Beim Melden eines Fehlers ausgefüllt: {1}. Was Sie dort schreiben, ist öffentlich, und Sie brauchen ein kostenloses GitHub-Konto.",
+ "Get aGoldenHub": "aGoldenHub herunterladen",
+ "More aGolden apps": "Weitere aGolden-Apps",
+ "Hide the bar (Settings brings it back)": "Leiste ausblenden (Einstellungen bringen sie zurück)",
+ "aGoldenHub keeps all your aGolden apps in one place: installing, versions and updates.": "aGoldenHub vereint alle Ihre aGolden-Apps an einem Ort: Installation, Versionen und Updates.",
+ "Show the aGoldenHub bar at the bottom of the app": "aGoldenHub-Leiste am unteren Rand der App anzeigen",
+ "It goes through the other aGolden apps, with the button to get aGoldenHub.": "Es wird über die anderen aGolden-Apps geleitet, mit der Schaltfläche zum Herunterladen von aGoldenHub.",
  "Language": "Sprache",
  "Display": "Anzeige",
  "Light": "Hell",
@@ -73,6 +84,7 @@
  "off": "aus",
  "Settings": "Einstellungen",
  "folder": "Ordner",
+ "Off": "Aus",
  "A small black command window titled \"Resetting {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the Settings folder (the app can't delete it while it's using it), opens the app again, and closes by itself.": "Ein kleines schwarzes Befehlsfenster mit dem Titel \"{1} wird zurückgesetzt…\" öffnet sich für einige Sekunden, nachdem die App geschlossen wurde. Das ist die Windows-eigene Eingabeaufforderung, von der App gestartet. Es wartet, bis die App geschlossen ist, löscht den Ordner Settings (die App kann ihn nicht löschen, solange sie ihn verwendet), öffnet die App wieder und schließt sich von selbst.",
  "A small black command window titled \"Removing {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the folders listed above (the app can't delete them while it's running), says it's done, and closes by itself.": "Ein kleines schwarzes Befehlsfenster mit dem Titel \"{1} wird entfernt…\" öffnet sich für einige Sekunden, nachdem die App geschlossen wurde. Das ist die Windows-eigene Eingabeaufforderung, von der App gestartet. Es wartet, bis die App geschlossen ist, löscht die oben aufgeführten Ordner (die App kann sie nicht löschen, solange sie läuft), meldet, dass es fertig ist, und schließt sich von selbst.",
  "its settings": "ihre Einstellungen",
@@ -105,5 +117,12 @@
  "The internet is off in this app (Settings → AI and Internet).": "Das Internet ist in dieser App aus (Einstellungen → KI/Internet).",
  "Don't ask again": "Nicht nochmal fragen",
  "Settings groups": "Einstellungsgruppen",
- "Bring settings from another aGolden app": "Einstellungen aus einer anderen aGolden-App übernehmen"
+ "Bring settings from another aGolden app": "Einstellungen aus einer anderen aGolden-App übernehmen",
+ "Motion": "Bewegung",
+ "Full": "Voll",
+ "Calm": "Ruhig",
+ "Off by itself while your system's own animations are off.": "Von selbst aus, solange die Animationen deines Systems aus sind.",
+ "Minimize": "Minimieren",
+ "Maximize": "Maximieren",
+ "Close": "Schließen"
 }

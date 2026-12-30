@@ -1,4 +1,15 @@
 {
+ "Suggest or report a bug": "Sugerir uma ideia ou relatar um bug",
+ "Opens this app's page on GitHub in your browser. You write it and send it there; the app itself sends nothing.": "Abre a página deste app no GitHub no seu navegador. Você escreve e envia por lá; o app em si não envia nada.",
+ "Suggest an idea": "Sugerir uma ideia",
+ "Report a bug": "Relatar um bug",
+ "Filled in when you report a bug: {1}. What you post there is public, and it needs a free GitHub account.": "Preenchido ao relatar um bug: {1}. O que você publicar lá é público, e é preciso ter uma conta gratuita no GitHub.",
+ "Get aGoldenHub": "Obtenha o aGoldenHub",
+ "More aGolden apps": "Mais aplicativos aGolden",
+ "Hide the bar (Settings brings it back)": "Oculte a barra (Configurações a traz de volta)",
+ "aGoldenHub keeps all your aGolden apps in one place: installing, versions and updates.": "aGoldenHub mantém todos os seus apps aGolden em um só lugar: instalação, versões e atualizações.",
+ "Show the aGoldenHub bar at the bottom of the app": "Mostrar a barra aGoldenHub na parte inferior do aplicativo",
+ "It goes through the other aGolden apps, with the button to get aGoldenHub.": "Ele passa pelos outros aplicativos aGolden, com o botão para obter o aGoldenHub.",
  "Language": "Idioma",
  "Display": "Exibição",
  "Light": "Claro",
@@ -73,6 +84,7 @@
  "off": "desativado",
  "Settings": "Configurações",
  "folder": "pasta",
+ "Off": "Desligado",
  "A small black command window titled \"Resetting {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the Settings folder (the app can't delete it while it's using it), opens the app again, and closes by itself.": "Uma pequena janela de comando preta chamada \"Redefinindo {1}…\" vai abrir por alguns segundos depois que o app fechar. É o próprio prompt de comando do Windows, iniciado pelo app: ele espera o app fechar, apaga a pasta Settings (o app não consegue apagá-la enquanto a usa), abre o app de novo e fecha sozinho.",
  "A small black command window titled \"Removing {1}…\" will open for a few seconds after the app closes. It's Windows' own command prompt, started by the app: it waits for the app to close, deletes the folders listed above (the app can't delete them while it's running), says it's done, and closes by itself.": "Uma pequena janela de comando preta chamada \"Removendo {1}…\" vai abrir por alguns segundos depois que o app fechar. É o próprio prompt de comando do Windows, iniciado pelo app: ele espera o app fechar, apaga as pastas listadas acima (o app não consegue apagá-las enquanto está em execução), avisa que terminou e fecha sozinho.",
  "its settings": "suas configurações",
@@ -105,5 +117,12 @@
  "The internet is off in this app (Settings → AI and Internet).": "A internet está desligada neste app (Configurações → IA/Internet).",
  "Don't ask again": "Não perguntar novamente",
  "Settings groups": "Grupos de configurações",
- "Bring settings from another aGolden app": "Traga configurações de outro app aGolden"
+ "Bring settings from another aGolden app": "Traga configurações de outro app aGolden",
+ "Motion": "Movimento",
+ "Full": "Completo",
+ "Calm": "Calmo",
+ "Off by itself while your system's own animations are off.": "Desliga sozinho enquanto as animações do seu sistema estiverem desligadas.",
+ "Minimize": "Minimizar",
+ "Maximize": "Maximizar",
+ "Close": "Fechar"
 }

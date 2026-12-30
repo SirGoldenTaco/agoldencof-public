@@ -22,6 +22,11 @@ exports.args = (map, s) => {
   // sv_lan 1 keeps this PC's address off the public server list: always on
   return [...BASE, "-heapsize", "1024000", "-no3dmenu", "-insecure", "-console", "-condebug", "+maxplayers", "4", "+sv_lan", "1", "+sv_cheats", "1", "+sv_maxrate", "0", "+sv_minrate", "20000", "+sv_timeout", "300", "+map", map, ...size];
 };
+// a friend's game: the host's own files and cheats apply, nothing here changes this player's files
+exports.joinArgs = (join, s) => {
+  if (!require("./invite").okJoin(join)) throw new Error("Unknown address");
+  return [...BASE, "-no3dmenu", "-insecure", "-console", "-windowed", "-w", String(s.width), "-h", String(s.height), "+rate", "20000", "+cl_timeout", "300", "+connect", join];
+};
 const sys = (n) => path.join(process.env.SystemRoot || "C:\\Windows", "System32", n);
 const run = (exe, a) => new Promise((ok) => cp.execFile(sys(exe), a, { windowsHide: true, timeout: 15000 }, (e, out) => ok(String(out || ""))));
 const has = async (name, extra) => (await run("tasklist.exe", ["/FI", "IMAGENAME eq " + name, ...(extra || []), "/NH"])).toLowerCase().includes(name);
@@ -35,8 +40,8 @@ exports.close = async () => {
   for (let i = 0; i < 12; i++) { if (!(await has("cof.exe"))) return true; await new Promise((r) => setTimeout(r, 500)); }
   return false;
 };
-exports.start = (map, s) => new Promise((ok, bad) => {
-  const a = exports.args(map, s), exe = path.join(GAME, "cof.exe");
+exports.start = (map, s, join) => new Promise((ok, bad) => {
+  const a = join ? exports.joinArgs(join, s) : exports.args(map, s), exe = path.join(GAME, "cof.exe");
   const p = cp.spawn(exe, a, { cwd: GAME, detached: true, stdio: "ignore" });
   p.once("error", bad); p.once("spawn", () => { p.unref(); ok(); });
 });

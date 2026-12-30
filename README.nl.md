@@ -1,5 +1,7 @@
-<!-- source-sha256: 50e5994241bef7cf44e6cf441bfd9d2e94f5608cb7f719faa20c7ed5319ea223 -->
+<!-- source-sha256: 9ff0059ca52753f8c6da58862fe71b8b8814cc68bd4053238ee621260e70589a -->
 > Deze pagina is automatisch vertaald en kan fouten bevatten. De Engelse pagina is de referentie: [README.md](README.md).
+
+<p align="center"><img src="docs/screenshots/banner.png" alt="aGoldenCOF" width="100%"></p>
 
 # aGoldenCOF
 
@@ -32,11 +34,13 @@ De app opent in de taal van je apparaat als die beschikbaar is, anders in het En
 <table>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-coop-dark.png"><img src="docs/screenshots/cof-coop-dark.png" width="420" alt="Co-op"></a><br><b>Co-op</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-cheats-dark.png"><img src="docs/screenshots/cof-cheats-dark.png" width="420" alt="Cheats"></a><br><b>Cheats</b></td></tr>
 <tr><td align="center" valign="top"><a href="docs/screenshots/cof-settings-dark.png"><img src="docs/screenshots/cof-settings-dark.png" width="420" alt="Instellingen"></a><br><b>Instellingen</b></td><td align="center" valign="top"><a href="docs/screenshots/cof-coop-light.png"><img src="docs/screenshots/cof-coop-light.png" width="420" alt="Licht thema"></a><br><b>Licht thema</b></td></tr>
+<tr><td align="center" valign="top" colspan="2"><a href="docs/screenshots/cof-join-dark.png"><img src="docs/screenshots/cof-join-dark.png" width="640" alt="Meedoen"></a><br><b>Meedoen</b></td></tr>
 </table>
 
 ## Wat het doet
 
 - **Co-op:** 42 maps uit de eerste en tweede campagne, met een zoekvak. **Map hosten** start het spel op de map die je hebt gekozen, voor maximaal 4 spelers.
+- **Meedoen:** plak de uitnodigingscode van een vriend en druk op **Meedoen met het spel**. Er verandert niets in je spelbestanden. **Weer meedoen met het laatste spel** brengt je terug.
 - **Singleplayer:** opent het hoofdmenu van het spel.
 - **Cheats, allemaal uit:**
   - oneindig uithoudingsvermogen
@@ -47,7 +51,7 @@ De app opent in de taal van je apparaat als die beschikbaar is, anders in het En
   - consolecommando's in spellen die je host
 - **Spelwaarden:** snelheid, genezing, wapenschade en vijanden, voor elke moeilijkheidsgraad. Gewijzigde waarden krijgen een gouden rand, en één knop zet ze allemaal terug.
 - **Spelbestanden:** toont wat er is gewijzigd en zet de originelen terug.
-- **Jouw uiterlijk:** de thema's Licht, Donker en AMOLED, tekstgrootte en opties voor het systeemvak.
+- **Jouw uiterlijk:** de thema's Licht, Donker en AMOLED, tekstgrootte, beweging (in het begin uit) en opties voor het systeemvak.
 
 **Alles staat in het begin uit.** Elke schakelaar staat uit wanneer je de app voor het eerst opent, en er wordt niets in het spel gewijzigd totdat je iets aanzet.
 
@@ -58,7 +62,7 @@ Vrienden hebben een manier nodig om je pc te bereiken. Een tunnel zoals [playit.
 1. Stel een UDP-tunnel in naar poort 27015 op je pc.
 2. Open in de app **Instellingen → Deelnameadres**, typ het adres en de poort die de tunnel je gaf en druk op **Opslaan**. Een kaal IP-adres wordt niet geaccepteerd, zodat je het jouwe niet per ongeluk deelt.
 3. Kies een map en druk op **Map hosten**. Wacht tot je in de map staat.
-4. Druk op **Deelnameregel kopiëren** en stuur de regel naar je vriend, die hem in de console van het spel plakt (de ~-toets).
+4. Druk op **Deelnameregel kopiëren** en stuur de regel naar je vriend, die hem in de console van het spel plakt (de ~-toets). Een vriend met deze app kan in plaats daarvan een uitnodigingscode gebruiken: druk op **Uitnodiging kopiëren**, en die plakt hem bij **Meedoen**. De code bevat je deelnameadres, de map en welke cheats aan staan, nooit je IP-adres.
 
 Je vrienden hebben ook Cry of Fear nodig, maar niet deze app. Het spel wordt gestart met `sv_lan 1`, waardoor het niet in de openbare serverlijst komt.
 
@@ -126,7 +130,7 @@ Het spel wordt via Steam gevonden, in elke bibliotheekmap. Wordt het niet gevond
 - Windows 10 / 11 (64-bit). De app heeft geen Linux- of Android-versie.
 - Het spel blokkeert `god` en `noclip` in co-op.
 - Een hobbyproject, geleverd zoals het is, zonder garantie.
-- Een bug gevonden? [Open een issue](../../issues/new/choose) (houd persoonlijke gegevens eruit). Een beveiligingsprobleem? Zie [SECURITY.md](.github/SECURITY.md).
+- Een bug gevonden? [Open een issue](../../issues/new/choose) (houd persoonlijke gegevens eruit). Een beveiligingsprobleem? Zie [SECURITY.md](.github/SECURITY.md). In de app: **Instellingen → Idee voorstellen of bug melden** (opent deze pagina; de app zelf verstuurt niets).
 
 ## Wat is er veranderd
 
